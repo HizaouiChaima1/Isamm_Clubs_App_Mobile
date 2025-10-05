@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C7E0F4">
+
+    <TextView
+        android:id="@+id/textView34"
+        android:layout_width="384dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="50dp"
+        android:text="Club Life Of Gamers ISAMM"
+        android:textColor="@color/purple_700"
+        android:textSize="28sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.481"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.153" />
+
+    <TextView
+        android:id="@+id/textView35"
+        android:layout_width="372dp"
+        android:layout_height="271dp"
+        android:text="Le Club &quot;Life of Gamers&quot; est un club étudiant à l'ISAMM. Comme son nom l'indique, le club est dédié aux jeux vidéo et à la culture geek en général. LOG est ouvert à tous les étudiants de l'ISAMM qui partagent une passion pour les jeux vidéo et les technologies de l'information. Le club organise régulièrement des événements, des tournois et des compétitions pour permettre aux membres de se rencontrer, de jouer ensemble et de partager leur expérience. En plus des événements, le club propose également des formations et des ateliers sur la programmation de jeux vidéo, la création de contenu, la gestion de communautés et d'autres compétences connexes. "
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.487"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.412" />
+
+    <ImageView
+        android:id="@+id/imageView21"
+        android:layout_width="130dp"
+        android:layout_height="94dp"
+        android:layout_marginStart="212dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.743"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.723"
+        app:srcCompat="@drawable/log" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="159dp"
+        android:layout_height="40dp"
+        android:text="Contact us"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.146"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.827" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

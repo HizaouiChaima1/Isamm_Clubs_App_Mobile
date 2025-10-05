@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C7E0F4">
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="371dp"
+        android:layout_height="68dp"
+        android:text="Club Isamm Events"
+        android:textColor="@color/purple_700"
+        android:textSize="36sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.244" />
+
+    <TextView
+        android:id="@+id/textView19"
+        android:layout_width="356dp"
+        android:layout_height="272dp"
+        android:text="Isamm events organise plusieurs événements pour les étudiants de l'institut et pour les visiteurs externes, tels que des conférences, des ateliers, des festivals, des concerts, et des soirées. Les événements sont organisés par les membres du club et sont ouverts à tous les étudiants de l'institut ainsi qu'aux personnes intéressées à y participer.Le Club ISAMM a pour but de promouvoir la culture, les activités artistiques, les sports et les échanges interculturels pour les étudiants de l'institut et pour la communauté dans son ensemble. Il offre également un espace de socialisation pour les étudiants et les visiteurs qui partagent les mêmes intérêts et passions."
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.51"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="106dp"
+        android:layout_height="93dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.888"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.785"
+        app:srcCompat="@drawable/img_3" />
+
+    <Button
+        android:id="@+id/button19"
+        android:layout_width="186dp"
+        android:layout_height="45dp"
+        android:text="Contact us"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.262"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.907" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

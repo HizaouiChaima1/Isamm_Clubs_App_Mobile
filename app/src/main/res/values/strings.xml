@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ISAMM_CULBS</string>
+    <string name="auth_error_message">app</string>
+    <string name="form">https://docs.google.com/forms/d/e/1FAIpQLSdLqJ9baX1fm9Z913cOSEQdu3Q9kSbDejSJehl8I9Gh7zkZHA/closedform</string>
+    <string name="FORMLOG">https://docs.google.com/forms/d/e/1FAIpQLSfhmxlm9zLmmevr-vlCNUDB2gA1Fwm3W4wWpVhqvEuzYfA9Vw/closedform</string>
+    <string name="votre_nom">Votre Nom :</string>
+    <string name="confirmez_votre_mot_de_passe">Confirmez votre mot de passe :</string>
+</resources>
